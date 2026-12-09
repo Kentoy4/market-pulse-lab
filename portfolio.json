@@ -1,0 +1,98 @@
+{
+  "start_date": "2026-12-09",
+  "start_capital_hkd": 100000,
+  "usdhk_rate": 7.8279,
+  "positions": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "entry_price": 129.86,
+      "shares": 8,
+      "cost_hkd": 8132.0,
+      "thesis": "AI infrastructure core"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "market": "US",
+      "entry_price": 476.88,
+      "shares": 3,
+      "cost_hkd": 11199.0,
+      "thesis": "Azure AI growth"
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "market": "US",
+      "entry_price": 660.62,
+      "shares": 2,
+      "cost_hkd": 10343.0,
+      "thesis": "Ad recovery + AI"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "market": "US",
+      "entry_price": 284.55,
+      "shares": 4,
+      "cost_hkd": 8910.0,
+      "thesis": "Valuation discount + AI"
+    },
+    {
+      "ticker": "700.HK",
+      "name": "Tencent",
+      "market": "HK",
+      "entry_price": 347.6,
+      "shares": 12,
+      "cost_hkd": 4171.0,
+      "thesis": "Games + WeChat"
+    },
+    {
+      "ticker": "9988.HK",
+      "name": "Alibaba",
+      "market": "HK",
+      "entry_price": 85.8,
+      "shares": 30,
+      "cost_hkd": 2574.0,
+      "thesis": "E-commerce + AliCloud AI"
+    },
+    {
+      "ticker": "0005.HK",
+      "name": "HSBC",
+      "market": "HK",
+      "entry_price": 127.5,
+      "shares": 25,
+      "cost_hkd": 3188.0,
+      "thesis": "High yield + re-rating"
+    },
+    {
+      "ticker": "3690.HK",
+      "name": "Meituan",
+      "market": "HK",
+      "entry_price": 67.2,
+      "shares": 20,
+      "cost_hkd": 1344.0,
+      "thesis": "Local life monopoly"
+    },
+    {
+      "ticker": "BTC-USD",
+      "name": "Bitcoin",
+      "market": "CRYPTO",
+      "entry_price": 48104.48,
+      "shares": 0.012,
+      "cost_hkd": 4519.0,
+      "thesis": "Digital gold + ETF"
+    },
+    {
+      "ticker": "GC=F",
+      "name": "Gold",
+      "market": "COMMODITY",
+      "entry_price": 3803.6,
+      "shares": 0.3,
+      "cost_hkd": 8932.0,
+      "thesis": "Inflation hedge"
+    }
+  ],
+  "cash_reserve_hkd": 36689.0
+}
