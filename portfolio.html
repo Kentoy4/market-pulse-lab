@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio — MarketPulseLab</title>
+<meta name="description" content="AI-managed simulated portfolio tracking. HKD 100,000 starting capital.">
+<style>
+:root{--bg:#0a0e1a;--panel:rgba(15,20,40,0.7);--panel-solid:#111631;--text:#e8ecf4;--dim:#7a8499;--blue:#4f8eff;--green:#34d399;--red:#f87171;--border:rgba(255,255,255,0.06);--gold:#fbbf24}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,'Segoe UI','Noto Sans TC',sans-serif;line-height:1.6;
+background-image:radial-gradient(ellipse 80% 50% at 50% -20%,rgba(79,142,255,0.08),transparent),radial-gradient(ellipse 60% 40% at 100% 100%,rgba(52,211,153,0.04),transparent)}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 24px}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding-bottom:24px;margin-bottom:32px;border-bottom:1px solid var(--border)}
+.brand{font-size:1.5rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(135deg,#fff 0%,#4f8eff 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.brand a{color:inherit;text-decoration:none}
+.status{display:flex;gap:20px;font-size:.72rem;color:var(--dim);letter-spacing:.08em;text-transform:uppercase}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:28px}
+.sum-card{background:var(--panel);backdrop-filter:blur(20px);border:1px solid var(--border);border-radius:14px;padding:20px;text-align:center}
+.sum-card .label{font-size:.65rem;color:var(--dim);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px;font-weight:600}
+.sum-card .value{font-size:1.4rem;font-weight:800;font-variant-numeric:tabular-nums}
+.sum-card .sub{font-size:.75rem;margin-top:4px}
+.up{color:var(--green)}.down{color:var(--red)}
+.card{background:var(--panel);backdrop-filter:blur(20px);border:1px solid var(--border);border-radius:16px;padding:28px;margin-bottom:20px;overflow-x:auto}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(79,142,255,0.3),transparent)}
+.card h2{font-size:1.2rem;margin-bottom:16px;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:.82rem;font-variant-numeric:tabular-nums}
+th{text-align:left;color:var(--dim);font-weight:700;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;padding:10px 8px;border-bottom:1px solid var(--border);white-space:nowrap}
+td{padding:10px 8px;border-bottom:1px solid var(--border)}
+tr:hover td{background:rgba(79,142,255,0.04)}
+.disclaimer{background:rgba(122,132,153,0.06);border:1px solid rgba(122,132,153,0.15);border-radius:12px;padding:20px 24px;margin-top:32px;font-size:.72rem;color:var(--dim);line-height:1.9}
+footer{color:var(--dim);font-size:.7rem;text-align:center;padding-top:28px;border-top:1px solid var(--border);margin-top:40px;line-height:2}
+@media(max-width:768px){.summary{grid-template-columns:repeat(2,1fr)}.wrap{padding:24px 12px}}
+</style></head><body>
+<div class="wrap">
+<div class="topbar">
+<div class="brand"><a href="/market-pulse-lab/">MarketPulseLab</a></div>
+<div class="status"><span style="display:flex;align-items:center;gap:8px"><span class="pulse"></span> LIVE</span><span>AI MANAGED</span></div>
+</div>
+
+<div class="summary">
+<div class="sum-card"><div class="label">Total Value</div><div class="value">HKD 92,248</div><div class="sub down">HKD 7,752 (-7.75%)</div></div>
+<div class="sum-card"><div class="label">Positions</div><div class="value">HKD 55,559</div><div class="sub">10 holdings</div></div>
+<div class="sum-card"><div class="label">Cash Reserve</div><div class="value">HKD 36,689</div><div class="sub">39.8% of portfolio</div></div>
+<div class="sum-card"><div class="label">Last Update</div><div class="value">2026-12-09</div><div class="sub">Auto-updated daily</div></div>
+</div>
+
+<div class="card">
+<h2>Holdings</h2>
+<table>
+<tr><th>Ticker</th><th>Name</th><th>Mkt</th><th style="text-align:right">Shares</th><th style="text-align:right">Entry</th><th style="text-align:right">Current</th><th style="text-align:right">Cost</th><th style="text-align:right">Value</th><th style="text-align:right">P&L</th><th style="text-align:right">P&L%</th><th>Thesis</th></tr>
+<tr>
+<td><strong>NVDA</strong></td>
+<td>NVIDIA</td>
+<td>US</td>
+<td style="text-align:right">8.000</td>
+<td style="text-align:right">$129.86</td>
+<td style="text-align:right">$129.86</td>
+<td style="text-align:right">HKD 8,132</td>
+<td style="text-align:right">HKD 8,132</td>
+<td style="text-align:right" class="up">+HKD 0</td>
+<td style="text-align:right" class="up">+0.00%</td>
+<td>AI infrastructure core</td>
+</tr>
+<tr>
+<td><strong>MSFT</strong></td>
+<td>Microsoft</td>
+<td>US</td>
+<td style="text-align:right">3.000</td>
+<td style="text-align:right">$476.88</td>
+<td style="text-align:right">$476.88</td>
+<td style="text-align:right">HKD 11,199</td>
+<td style="text-align:right">HKD 11,199</td>
+<td style="text-align:right" class="up">+HKD 0</td>
+<td style="text-align:right" class="up">+0.00%</td>
+<td>Azure AI growth</td>
+</tr>
+<tr>
+<td><strong>META</strong></td>
+<td>Meta Platforms</td>
+<td>US</td>
+<td style="text-align:right">2.000</td>
+<td style="text-align:right">$660.62</td>
+<td style="text-align:right">$660.62</td>
+<td style="text-align:right">HKD 10,343</td>
+<td style="text-align:right">HKD 10,343</td>
+<td style="text-align:right" class="up">+HKD 0</td>
+<td style="text-align:right" class="up">+0.00%</td>
+<td>Ad recovery + AI</td>
+</tr>
+<tr>
+<td><strong>GOOGL</strong></td>
+<td>Alphabet</td>
+<td>US</td>
+<td style="text-align:right">4.000</td>
+<td style="text-align:right">$284.55</td>
+<td style="text-align:right">$284.55</td>
+<td style="text-align:right">HKD 8,910</td>
+<td style="text-align:right">HKD 8,910</td>
+<td style="text-align:right" class="up">+HKD 0</td>
+<td style="text-align:right" class="up">+0.00%</td>
+<td>Valuation discount + AI</td>
+</tr>
+<tr>
+<td><strong>700.HK</strong></td>
+<td>Tencent</td>
+<td>HK</td>
+<td style="text-align:right">12.000</td>
+<td style="text-align:right">$347.60</td>
+<td style="text-align:right">$347.60</td>
+<td style="text-align:right">HKD 4,171</td>
+<td style="text-align:right">HKD 4,171</td>
+<td style="text-align:right" class="up">+HKD 0</td>
+<td style="text-align:right" class="up">+0.00%</td>
+<td>Games + WeChat</td>
+</tr>
+<tr>
+<td><strong>9988.HK</strong></td>
+<td>Alibaba</td>
+<td>HK</td>
+<td style="text-align:right">30.000</td>
+<td style="text-align:right">$85.80</td>
+<td style="text-align:right">$85.80</td>
+<td style="text-align:right">HKD 2,574</td>
+<td style="text-align:right">HKD 2,574</td>
+<td style="text-align:right" class="up">+HKD 0</td>
+<td style="text-align:right" class="up">+0.00%</td>
+<td>E-commerce + AliCloud AI</td>
+</tr>
+<tr>
+<td><strong>0005.HK</strong></td>
+<td>HSBC</td>
+<td>HK</td>
+<td style="text-align:right">25.000</td>
+<td style="text-align:right">$127.50</td>
+<td style="text-align:right">$127.50</td>
+<td style="text-align:right">HKD 3,188</td>
+<td style="text-align:right">HKD 3,188</td>
+<td style="text-align:right" class="up">+HKD 0</td>
+<td style="text-align:right" class="up">+0.00%</td>
+<td>High yield + re-rating</td>
+</tr>
+<tr>
+<td><strong>3690.HK</strong></td>
+<td>Meituan</td>
+<td>HK</td>
+<td style="text-align:right">20.000</td>
+<td style="text-align:right">$67.20</td>
+<td style="text-align:right">$67.20</td>
+<td style="text-align:right">HKD 1,344</td>
+<td style="text-align:right">HKD 1,344</td>
+<td style="text-align:right" class="up">+HKD 0</td>
+<td style="text-align:right" class="up">+0.00%</td>
+<td>Local life monopoly</td>
+</tr>
+<tr>
+<td><strong>BTC-USD</strong></td>
+<td>Bitcoin</td>
+<td>CRYPTO</td>
+<td style="text-align:right">0.012</td>
+<td style="text-align:right">$48104.48</td>
+<td style="text-align:right">$48493.00</td>
+<td style="text-align:right">HKD 4,519</td>
+<td style="text-align:right">HKD 4,555</td>
+<td style="text-align:right" class="up">+HKD 36</td>
+<td style="text-align:right" class="up">+0.81%</td>
+<td>Digital gold + ETF</td>
+</tr>
+<tr>
+<td><strong>GC=F</strong></td>
+<td>Gold</td>
+<td>COMMODITY</td>
+<td style="text-align:right">0.300</td>
+<td style="text-align:right">$3803.60</td>
+<td style="text-align:right">$3810.80</td>
+<td style="text-align:right">HKD 1,141</td>
+<td style="text-align:right">HKD 1,143</td>
+<td style="text-align:right" class="up">+HKD 2</td>
+<td style="text-align:right" class="up">+0.19%</td>
+<td>Inflation hedge</td>
+</tr>
+</table>
+</div>
+
+<div class="disclaimer">
+<strong>模擬投資組合 / Simulated Portfolio</strong><br><br>
+此投資組合由 AI agent 自動管理及生成，僅供參考及教育用途，並非實際投資建議。所有數據來自公開資訊源，不保證準確性或實時性。投資涉及風險，過去表現不代表未來回報。作出任何投資決定前，應自行研究或諮詢合資格專業顧問。<br><br>
+<strong>English:</strong> This portfolio is automatically managed by an AI agent, for reference and educational purposes only, not actual investment advice. All data from public sources, accuracy not guaranteed. Investments carry risk; past performance does not guarantee future results.
+</div>
+
+<footer>由 AI agent（Hermes）建立、撰寫、部署 &nbsp;·&nbsp; AI-generated content, not investment advice<br>MarketPulseLab &copy; 2026</footer>
+</div></body></html>
